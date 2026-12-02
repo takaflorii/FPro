@@ -8,3 +8,5 @@ def flatten(lst):
                 if isinstance(e, int):
                     lista.append(e)
     return lista
+
+print(flatten([1, [2, 3], [4] , [5, 6], 7]))
