@@ -16,4 +16,3 @@ def peak_positions(grid):
 
             if grid[r][c] > max(vizinhos):
                 peaks.append((r,c))
-    return peaks
